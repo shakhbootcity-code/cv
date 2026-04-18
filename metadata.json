@@ -1,0 +1,5 @@
+{
+  "name": "HR AI Screening System",
+  "description": "An AI-powered HR system for screening and evaluating CVs against job requirements.",
+  "requestFramePermissions": []
+}
